@@ -1,0 +1,1000 @@
+1 Pathrazer of Ulamog
+1 Dawn of Hope
+1 Thrumming Stone
+1 Trophy Mage
+1 Cid, Freeflier Pilot
+1 Surge Conductor
+1 Mox Jasper
+1 Ancient Ziggurat
+1 Starfield of Nyx
+1 Banishing Light
+1 Bruna, the Fading Light
+1 Voyager Quickwelder
+1 Emrakul, the World Anew
+1 Ajani's Welcome
+1 Emrakul's Messenger
+1 Faerie Seer
+1 The Seriema
+1 Endbringer
+1 Thalia, Guardian of Thraben
+1 Sceptre of Eternal Glory
+1 Abundant Countryside
+1 Perch Protection
+1 Halvar, God of Battle // Sword of the Realms
+1 Envoy of the Ancestors
+1 The Indomitable
+1 Ichormoon Gauntlet
+1 Whelming Wave
+1 Your Temple Is Under Attack
+1 God-Pharaoh's Statue
+1 Wavebreak Hippocamp
+1 Oath of Teferi
+1 Codex Shredder
+1 Brilliant Restoration
+1 Sol Talisman
+1 Dowsing Dagger // Lost Vale
+1 Endless Atlas
+1 Thieving Skydiver
+1 Greater Auramancy
+1 The Immortal Sun
+1 Alandra, Sky Dreamer
+1 Kozilek, the Broken Reality
+1 Aminatou's Augury
+1 Ajani's Pridemate
+1 Zhalfirin Void
+1 Mimic Vat
+1 The Chain Veil
+1 Otherworldly Gaze
+1 Myr Convert
+1 Crib Swap
+1 Mischievous Mystic
+1 Valorous Stance
+1 Vega, the Watcher
+1 Mirrodin Besieged
+1 Astral Dragon
+1 Forced Fruition
+1 Staff of the Storyteller
+1 Ultimate Magic: Holy
+1 Mycosynth Wellspring
+1 Merchant Scroll
+1 Zack Fair
+1 Blade of the Bloodchief
+1 Weatherlight
+1 Karn, Legacy Reforged
+1 Nulldrifter
+1 Icon of Ancestry
+1 Echoing Deeps
+1 Expropriate
+1 Selfless Squire
+1 Ancient Stone Idol
+1 Echo of Eons
+1 Odric, Master Tactician
+1 Gisela, the Broken Blade
+1 The Unagi of Kyoshi Island
+1 Angelic Destiny
+1 Essence Scatter
+1 Aettir and Priwen
+1 Efficient Construction
+1 Voldaren Estate
+1 Careful Study
+1 Pemmin's Aura
+1 Armored Skyhunter
+1 Eldrazi Confluence
+1 Skyclave Relic
+1 Dollmaker's Shop // Porcelain Gallery
+1 Temple of the Dragon Queen
+1 Tamiyo's Journal
+1 Planar Nexus
+1 The Mind Stone
+1 Ghirapur Orrery
+1 Unquestioned Authority
+1 Haughty Djinn
+1 Baird, Steward of Argive
+1 Unsummon
+1 Andúril, Narsil Reforged
+1 Flesh Duplicate
+1 Aether Spellbomb
+1 Scholar of New Horizons
+1 Thornbite Staff
+1 Prosperous Thief
+1 Wrecking Ball Arm
+1 Quick Study
+1 Crystal Grotto
+1 Settle the Wreckage
+1 Spider-Sense
+1 Gold-Forged Thopteryx
+1 Brass Squire
+1 Linvala, Keeper of Silence
+1 Kabira Takedown // Kabira Plateau
+1 Baldur's Gate
+1 Brazen Borrower // Petty Theft
+1 Throne of the God-Pharaoh
+1 Kuldotha Forgemaster
+1 Cursed Totem
+1 Torrential Gearhulk
+1 Cryptothrall
+1 Prologue to Phyresis
+1 Jwari Disruption // Jwari Ruins
+1 Arch of Orazca
+1 Sea Gate
+1 Danny Pink
+1 Impulse
+1 Dragonstorm Globe
+1 Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal
+1 Gateway Plaza
+1 Pip-Boy 3000
+1 Ugin's Labyrinth
+1 Mind's Dilation
+1 Temporal Mastery
+1 Zenith Chronicler
+1 Survivors' Encampment
+1 Dusk Legion Duelist
+1 Firdoch Core
+1 Ultima, Origin of Oblivion
+1 Teferi's Time Twist
+1 Invisible Stalker
+1 Gandalf the White
+1 Gauntlet of Power
+1 Hinterland Sanctifier
+1 Skysovereign, Consul Flagship
+1 Krang, Utrom Warlord
+1 Step Through
+1 Spine of Ish Sah
+1 Chief of the Foundry
+1 Ascend from Avernus
+1 Nadir Kraken
+1 Gond Gate
+1 Estrid's Invocation
+1 Iron Spider, Stark Upgrade
+1 Heroes' Podium
+1 Scene of the Crime
+1 Cyberman Patrol
+1 Gilded Drake
+1 Mistveil Plains
+1 Sleight of Hand
+1 Folio of Fancies
+1 Rumble Arena
+1 World Map
+1 Traumatize
+1 Emeria's Call // Emeria, Shattered Skyclave
+1 Urza's Bauble
+1 Boseiju, Who Shelters All
+1 Sundial of the Infinite
+1 Cosmos Elixir
+1 Magic Damper
+1 Volatile Fault
+1 Virtue of Loyalty // Ardenvale Fealty
+1 Thousand-Faced Shadow
+1 Mirrorpool
+1 Tragic Arrogance
+1 Youthful Valkyrie
+1 Walking Atlas
+1 Ethersworn Canonist
+1 Mist-Cloaked Herald
+1 Momentary Blink
+1 Fog Bank
+1 Shimmer Dragon
+1 Dazzling Angel
+1 Cloudstone Curio
+1 Valkyrie Harbinger
+1 Weathered Sentinels
+1 Sword of War and Peace
+1 Court of Cunning
+1 Expel the Interlopers
+1 Hyena Umbra
+1 Semester's End
+1 Storm Herd
+1 Aerial Extortionist
+1 Chromatic Star
+1 Drift of Phantasms
+1 Crystalline Crawler
+1 Nykthos Paragon
+1 Aetherspouts
+1 Sanctum of Ugin
+1 Quietus Spike
+1 Appa, Steadfast Guardian
+1 Zhulodok, Void Gorger
+1 Genesis Chamber
+1 Crossroads Village
+1 Meekstone
+1 Tishana's Tidebinder
+1 Lazotep Plating
+1 Raise the Past
+1 Eye of Ugin
+1 Pariah
+1 One with the Machine
+1 Mana Sculpt
+1 Voice of the Blessed
+1 Struggle for Project Purity
+1 Paradox Haze
+1 Starnheim Aspirant
+1 Duplicant
+1 Kozilek's Unsealing
+1 Gathering Stone
+1 Celestine, the Living Saint
+1 Daze
+1 Inquisitive Glimmer
+1 Flumph
+1 Eclipsed Realms
+1 Beacon of Immortality
+1 Octopus Form
+1 Shadow Rift
+1 Alseid of Life's Bounty
+1 Spectacular Spider-Man
+1 Transcendent Envoy
+1 Belladonna Took
+1 Magewright's Stone
+1 Shoreline Looter
+1 Vedalken Archmage
+1 Stormtide Leviathan
+1 Herald of War
+1 Mirrex
+1 Wash Away
+1 Comeuppance
+1 Uncharted Haven
+1 Oswald Fiddlebender
+1 Fraying Sanity
+1 Miscast
+1 Resurgent Belief
+1 Cackling Counterpart
+1 Dance of the Manse
+1 Glistening Sphere
+1 Library of Leng
+1 Umezawa's Jitte
+1 Mocking Sprite
+1 Finale of Glory
+1 Ancestral Vision
+1 Impostor Syndrome
+1 Cosmogrand Zenith
+1 Angel of Destiny
+1 Tasha's Hideous Laughter
+1 Peter Parker's Camera
+1 Basilisk Gate
+1 Misleading Signpost
+1 Cultivator's Caravan
+1 Case of the Ransacked Lab
+1 Regal Caracal
+1 Stonespeaker Crystal
+1 The Warring Triad
+1 Machine God's Effigy
+1 Lae'zel's Acrobatics
+1 Inspiring Leader
+1 Brimaz, King of Oreskos
+1 Legion Loyalty
+1 Thraben Charm
+1 Maze's End
+1 Hermes, Overseer of Elpis
+1 Irma, Part-Time Mutant
+1 The Endstone
+1 Bribery
+1 Marang River Regent // Coil and Catch
+1 Phyrexian Walker
+1 Hall of the Bandit Lord
+1 Planetarium of Wan Shi Tong
+1 Necroduality
+1 Arcanis the Omnipotent
+1 Ajani, Strength of the Pride
+1 Winter Moon
+1 Tolarian Winds
+1 Overlord of the Floodpits
+1 Spirit Link
+1 Syr Ginger, the Meal Ender
+1 Time Stretch
+1 Vnwxt, Verbose Host
+1 Power Conduit
+1 Abdel Adrian, Gorion's Ward
+1 Mirror Room // Fractured Realm
+1 Consult the Star Charts
+1 The Mightstone and Weakstone
+1 Zellix, Sanity Flayer
+1 Holdout Settlement
+1 Chivalric Alliance
+1 Starnheim Courser
+1 Spawnbed Protector
+1 Robe of Stars
+1 Auriok Champion
+1 Master of Ceremonies
+1 Mindsplice Apparatus
+1 Eldrazi Displacer
+1 Welding Jar
+1 Mountain Valley
+1 Angel of Indemnity
+1 Selfless Savior
+1 Reaver Titan
+1 Stonybrook Banneret
+1 Render Silent
+1 Hidden Hideout
+1 Mendicant Core, Guidelight
+1 Empyrean Eagle
+1 Treasure Map // Treasure Cove
+1 Phyrexian Vindicator
+1 The Theorist, Jace Beleren
+1 Splash Portal
+1 Blinkmoth Nexus
+1 Reshape
+1 Radstorm
+1 Daily Bugle Building
+1 Blighted Agent
+1 Inevitable Betrayal
+1 The Gold Saucer
+1 Temporal Manipulation
+1 Temporal Trespass
+1 Norn's Choirmaster
+1 Lavinia, Azorius Renegade
+1 O'aka, Traveling Merchant
+1 Test of Endurance
+1 Temple Altisaur
+1 Surge of Salvation
+1 Collective Effort
+1 Elspeth Conquers Death
+1 Citadel Gate
+1 Sunfall
+1 Jace, the Mind Sculptor
+1 Witch's Oven
+1 Lyse Hext
+1 Gogo, Master of Mimicry
+1 Tolaria West
+1 Mirrorworks
+1 Light-Paws, Emperor's Voice
+1 Spirit Water Revival
+1 Lunarch Veteran // Luminous Phantom
+1 Eluge, the Shoreless Sea
+1 River's Rebuke
+1 Nesting Dovehawk
+1 Memory Lapse
+1 Saw It Coming
+1 Diamond City
+1 Favorable Winds
+1 Mycosynth Golem
+1 Flayer of Loyalties
+1 Lulu, Stern Guardian
+1 Heap Gate
+1 Tiller Engine
+1 Shielded by Faith
+1 Solar Transformer
+1 Command Bridge
+1 Tenuous Truce
+1 Sunscorched Desert
+1 Ghost Vacuum
+1 Sigil of Sleep
+1 Celestial Armor
+1 Eiganjo Castle
+1 Gemstone Mine
+1 Riverchurn Monument
+1 Geode Golem
+1 Malcolm, Keen-Eyed Navigator
+1 Champions from Beyond
+1 Serra Paragon
+1 Ingenious Prodigy
+1 Skittering Cicada
+1 Phyrexian Triniform
+1 Desert of the True
+1 Promising Vein
+1 Parhelion II
+1 On Wings of Gold
+1 Dalkovan Encampment
+1 Wakening Sun's Avatar
+1 Pippin, Guard of the Citadel
+1 Gods Willing
+1 Mishra's Factory
+1 Mjölnir, Storm Hammer
+1 Alisaie Leveilleur
+1 Nautiloid Ship
+1 Study Hall
+1 Leonin Warleader
+1 Prince Imrahil the Fair
+1 Hallowed Haunting
+1 Leyline of Hope
+1 Jin-Gitaxias // The Great Synthesis
+1 Skyhunter Strike Force
+1 Spell Swindle
+1 Aang, Swift Savior // Aang and La, Ocean's Fury
+1 The Ten Rings
+1 Soulless Jailer
+1 Canoptek Spyder
+1 Shelter
+1 Angelic Accord
+1 Orzhov Advokist
+1 Worldwalker Helm
+1 Sphinx's Revelation
+1 Mistblade Shinobi
+1 Luminarch Ascension
+1 Teferi, Temporal Pilgrim
+1 Take Up the Shield
+1 Blitzball
+1 Coalition Relic
+1 Hope of Ghirapur
+1 Court of Vantress
+1 Vizier of Tumbling Sands
+1 Speaker of the Heavens
+1 Summon: Leviathan
+1 White Plume Adventurer
+1 Bane of Bala Ged
+1 Tempered Steel
+1 Mech Hangar
+1 Flagstones of Trokair
+1 Make a Stand
+1 Rocky Tar Pit
+1 Kinjalli's Sunwing
+1 Secluded Starforge
+1 Songbirds' Blessing
+1 Restless Anchorage
+1 Counterbalance
+1 Commit // Memory
+1 Cut Your Losses
+1 Bishop of Wings
+1 Quasiduplicate
+1 Summon: Ixion
+1 Jeweled Amulet
+1 Lembas
+1 Seal of Cleansing
+1 Selective Obliteration
+1 Transmutation Font
+1 Rule of Law
+1 Blasting Station
+1 Jace Beleren
+1 Visions of Beyond
+1 Doubling Cube
+1 Riptide Gearhulk
+1 Titan's Presence
+1 Bilbo's Gambit
+1 Darksteel Reactor
+1 Winter Orb
+1 White Sun's Zenith
+1 Eden, Seat of the Sanctum
+1 Smile at Death
+1 Waterbender Ascension
+1 Aether Hub
+1 Capital City
+1 Ulamog's Crusher
+1 Heliod, God of the Sun
+1 Esior, Wardwing Familiar
+1 Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time
+1 Ghostway
+1 River Kelpie
+1 Salvation Engine
+1 Rikku, Resourceful Guardian
+1 White Auracite
+1 Master of the Pearl Trident
+1 The Masamune
+1 Tempting Contract
+1 Voyage Home
+1 It'll Quench Ya!
+1 Stroke of Genius
+1 Increasing Devotion
+1 Scion of Oona
+1 Forgotten Creation
+1 Deceptive Frostkite
+1 Eidolon of Countless Battles
+1 Ultron, Artificial Malevolence
+1 Heliod, the Radiant Dawn // Heliod, the Warped Eclipse
+1 Ulamog's Dreadsire
+1 Daybreak Coronet
+1 Thryx, the Sudden Storm
+1 See Double
+1 Lux Artillery
+1 Repurposing Bay
+1 Steel of the Godhead
+1 Andúril, Flame of the West
+1 Redemption Arc
+1 Council's Judgment
+1 Arahbo, the First Fang
+1 Prowler's Helm
+1 Nim Deathmantle
+1 Chrome Host Seedshark
+1 Restoration Seminar
+1 Folk Hero
+1 Spellstutter Sprite
+1 Prosperity
+1 Torpor Orb
+1 Overlord of the Mistmoors
+1 Eidolon of Rhetoric
+1 Pit of Offerings
+1 Sphinx's Tutelage
+1 K-9, Mark I
+1 Leyline of Transformation
+1 Orcrist, Goblin-cleaver
+1 Absorb
+1 Aetherworks Marvel
+1 Clone
+1 Kiora, the Rising Tide
+1 Didn't Say Please
+1 The Book of Exalted Deeds
+1 Snapback
+1 Soul of New Phyrexia
+1 Cryogen Relic
+1 Knight Exemplar
+1 Arcbound Ravager
+1 Hide on the Ceiling
+1 Stone of Erech
+1 Frontline Medic
+1 Winged Words
+1 Detection Tower
+1 Liquimetal Coating
+1 White Lotus Tile
+1 The Second Doctor
+1 War of the Last Alliance
+1 Victory Chimes
+1 Shadow of the Second Sun
+1 Avishkar Raceway
+1 Timetwister
+1 Vexing Puzzlebox
+1 Syncopate
+1 Clone Legion
+1 Airbending Lesson
+1 Cloudblazer
+1 Mind's Desire
+1 Amphin Mutineer
+1 Idolized
+1 Flow of Knowledge
+1 Angel of Serenity
+1 Thopter Fabricator
+1 Teferi, Hero of Dominaria
+1 Charix, the Raging Isle
+1 Sharding Sphinx
+1 Rabble Rousing
+1 Abzan Battle Priest
+1 Reveillark
+1 Rise and Shine
+1 Gonti's Aether Heart
+1 Conformer Shuriken
+1 Desert of the Mindful
+1 Minds Aglow
+1 Pariah's Shield
+1 Echocasting Symposium
+1 Reya Dawnbringer
+1 Ninja of the Deep Hours
+1 Kor Haven
+1 Brave the Elements
+1 Transmute Artifact
+1 Extinguisher Battleship
+1 Aether Gale
+1 Moon-Circuit Hacker
+1 Sakashima's Student
+1 Mnemonic Deluge
+1 Relm's Sketching
+1 Retether
+1 Harmonized Trio // Brainstorm
+1 Sanctum of Eternity
+1 Faithful Mending
+1 Secrets of the Dead
+1 Storm of Saruman
+1 Baldin, Century Herdmaster
+1 Thunderhawk Gunship
+1 Stunt Double
+1 Angelic Gift
+1 Flow State
+1 The Ooze
+1 Warden of Evos Isle
+1 Interplanar Beacon
+1 Metalworker
+1 Matoya, Archon Elder
+1 Thirst for Discovery
+1 Goldnight Commander
+1 Amazing Acrobatics
+1 Oltec Matterweaver
+1 Healer's Hawk
+1 Teferi, Temporal Archmage
+1 Yes Man, Personal Securitron
+1 Diluvian Primordial
+1 Sunblast Angel
+1 Martial Impetus
+1 Curse of Verbosity
+1 Access Denied
+1 Bucknard's Everfull Purse
+1 Preston, the Vanisher
+1 Village Bell-Ringer
+1 Fortune Teller's Talent
+1 Nils, Discipline Enforcer
+1 Will of the Temur
+1 Hour of Revelation
+1 Reckoner Bankbuster
+1 Infiltration Lens
+1 Fear of Sleep Paralysis
+1 Hop to It
+1 Heartstone
+1 Svyelun of Sea and Sky
+1 Herald of Eternal Dawn
+1 Aboleth Spawn
+1 Jazal Goldmane
+1 Alphinaud Leveilleur
+1 Another Round
+1 Bygone Colossus
+1 Court of Ardenvale
+1 Stoneskin
+1 Lifecreed Duo
+1 Marketback Walker
+1 Memory Erosion
+1 Replenish
+1 Lossarnach Captain
+1 Whitemane Lion
+1 Baral's Expertise
+1 Grand Coliseum
+1 Animal Sanctuary
+1 Throne of Geth
+1 Heliod's Pilgrim
+1 And They Shall Know No Fear
+1 Illusionist's Gambit
+1 Hedron Crawler
+1 Crested Sunmare
+1 Breaker of Creation
+1 Roil Elemental
+1 Empowered Autogenerator
+1 Desecrate Reality
+1 Hero's Heirloom
+1 Fiend Hunter
+1 Boomerang Basics
+1 Unctus, Grand Metatect
+1 Mavren Fein, Dusk Apostle
+1 Absolute Virtue
+1 Traxos, Scourge of Kroog
+1 Starfield Shepherd
+1 Protection Magic
+1 Reins of Power
+1 Behold the Multiverse
+1 Luminarch Aspirant
+1 Lux Cannon
+1 Legion's Landing // Adanto, the First Fort
+1 Cactus Preserve
+1 Tidespout Tyrant
+1 Pentad Prism
+1 Airbender's Reversal
+1 Elementalist's Palette
+1 Noble Heritage
+1 Arcane Adaptation
+1 Solemnity
+1 Unsettled Mariner
+1 Solitary Confinement
+1 Honor-Worn Shaku
+1 Palace Jailer
+1 Inherited Envelope
+1 Divine Reckoning
+1 Unlicensed Hearse
+1 Bovine Intervention
+1 Dion, Bahamut's Dominant // Bahamut, Warden of Light
+1 Stonehewer Giant
+1 Heirloom Blade
+1 Chocobo Knights
+1 Captain of the Watch
+1 Vesuvan Duplimancy
+1 The Legend of Yangchen // Avatar Yangchen
+1 Mathemagics
+1 Mystic Reflection
+1 Quicksilver Amulet
+1 Hidden Strings
+1 Workshop Assistant
+1 Clown Car
+1 Dancer's Chakrams
+1 Search for Azcanta // Azcanta, the Sunken Ruin
+1 Merrow Reejerey
+1 Alloy Myr
+1 Unfinished Business
+1 Inquisitor's Flail
+1 Swift Reconfiguration
+1 Encroaching Mycosynth
+1 Bronzebeak Foragers
+1 Vision Skeins
+1 Artful Dodge
+1 Shield Sphere
+1 Roadside Reliquary
+1 Bag of Holding
+1 Redress Fate
+1 Angel of Finality
+1 Children of Korlis
+1 Zuko's Exile
+1 Sandstone Oracle
+1 Rug of Smothering
+1 The Irencrag
+1 Harbinger of the Seas
+1 Eaten by Piranhas
+1 Armageddon
+1 Karmic Justice
+1 Lotus Bloom
+1 Spell Stutter
+1 Enter the Avatar State
+1 Birthday Escape
+1 Hushbringer
+1 Troop of Ponies
+1 Beza, the Bounding Spring
+1 Scion of Draco
+1 Ring of the Lucii
+1 Desolation Twin
+1 Kaito, Cunning Infiltrator
+1 Mirelurk Queen
+1 Changeling Wayfinder
+1 Dismantling Wave
+1 King of the Pride
+1 Subtlety
+1 Jasmine Dragon Tea Shop
+1 Essence Channeler
+1 Open the Vaults
+1 Scavenged Brawler
+1 Lilypad Village
+1 Prava of the Steel Legion
+1 Sludge Monster
+1 Devastation Tide
+1 Metallurgic Summonings
+1 Unable to Scream
+1 Sower of Temptation
+1 Hare Apparent
+1 Galerider Sliver
+1 Coin of Mastery
+1 Horizon Stone
+1 Tezzeret, Betrayer of Flesh
+1 Copy Artifact
+1 Moogles' Valor
+1 Turbulent Shore
+1 Retraction Helix
+1 Spawning Kraken
+1 Obelisk of Urd
+1 Ajani's Chosen
+1 Merfolk Sovereign
+1 Drogskol Reaver
+1 Angelic Field Marshal
+1 Sword of the Squeak
+1 Nazgûl Battle-Mace
+1 Kykar, Zephyr Awakener
+1 Canoptek Scarab Swarm
+1 Rogue's Gloves
+1 Wizards of Thay
+1 Assault Suit
+1 Anti-Venom, Horrifying Healer
+1 Azami, Lady of Scrolls
+1 Artificer Class
+1 Replication Technique
+1 Cosmic Intervention
+1 Mirrorhall Mimic // Ghastly Mimicry
+1 Remote Isle
+1 Sword of Sinew and Steel
+1 Kopala, Warden of Waves
+1 Feather of Flight
+1 Throne of the High City
+1 Turnabout
+1 Dawn of a New Age
+1 Angel of Invention
+1 Elesh Norn // The Argent Etchings
+1 Captain America's Shield
+1 Mirrormind Crown
+1 Revitalize
+1 Spawning Pit
+1 Ghostly Dancers
+1 Jace's Sanctum
+1 Karn's Temporal Sundering
+1 Alms Collector
+1 Search for Glory
+1 Watcher of the Spheres
+1 Liliana the Faultless
+1 Mass Calcify
+1 Minn, Wily Illusionist
+1 Dress Down
+1 Mask of Avacyn
+1 Season of the Burrow
+1 Wall of Reverence
+1 Gossip's Talent
+1 Norn's Decree
+1 Coppercoat Vanguard
+1 Foil
+1 Inspiring Refrain
+1 Maul of the Skyclaves
+1 Ethereal Investigator
+1 Crucible of the Spirit Dragon
+1 Azure Beastbinder
+1 Emperor Mihail II
+1 The Underworld Cookbook
+1 Leap
+1 Endless Foot Assault
+1 Solar Array
+1 Tectonic Edge
+1 Kor Cartographer
+1 Murmuration
+1 Portent
+1 Waterbending Lesson
+1 The Millennium Calendar
+1 Benthic Anomaly
+1 Scroll of Fate
+1 Teferi, Mage of Zhalfir
+1 Aang's Journey
+1 Firemind Vessel
+1 Verity Circle
+1 Soaring Lightbringer
+1 Manakin
+1 Glacial Floodplain
+1 Excalibur II
+1 Idyllic Grange
+1 Flickering Ward
+1 Realmbreaker, the Invasion Tree
+1 Submerge
+1 Ajani, Caller of the Pride
+1 Yoshimaru, Ever Faithful
+1 Defiler of Dreams
+1 Darksteel Angel
+1 Fractured Identity
+1 Decoction Module
+1 Hakoda, Selfless Commander
+1 Archmage of Echoes
+1 Indomitable Ancients
+1 Big Mother Mouser
+1 Tezzeret, Artifice Master
+1 Summon: Valefor
+1 Notorious Throng
+1 Metropolis Reformer
+1 Resurrection Orb
+1 Clockspinning
+1 Retrofitter Foundry
+1 King T'Challa // Black Panther, Hope Enduring
+1 Three Tree Mascot
+1 Katara, Water Tribe's Hope
+1 Akroan Horse
+1 Aether Tunnel
+1 Mister Fantastic, Reed Richards
+1 Hall of Echoes
+1 Vizier of Many Faces
+1 Diffusion Sliver
+1 With Great Power . . .
+1 Plumecreed Escort
+1 Merfolk Looter
+1 Shuri, Wakandan Inventor
+1 Hordewing Skaab
+1 Bonescythe Sliver
+1 Crystalline Sliver
+1 Consuming Tide
+1 Permission Denied
+1 Teferi, Who Slows the Sunset
+1 Spectral Deluge
+1 Sentinel Sliver
+1 Dissipation Field
+1 Shifting Sliver
+1 Chaos Wand
+1 Enter the Infinite
+1 Boon Reflection
+1 Vexilus Praetor
+1 Staff of Titania
+1 Rolling Hamsphere
+1 Navigation Orb
+1 Walking Bulwark
+1 Sword of Body and Mind
+1 Urza's Factory
+1 Rammas Echor, Ancient Shield
+1 Mirage Mesa
+1 Animation Module
+1 Darksteel Juggernaut
+1 Blue Sun's Twilight
+1 Luxior, Giada's Gift
+1 Wall of Denial
+1 Deeproot Waters
+1 Dazzling Denial
+1 Seer's Sundial
+1 Mothdust Changeling
+1 Horn of the Mark
+1 Raise the Alarm
+1 Nyx-Fleece Ram
+1 Cauldron of Souls
+1 The Restoration of Eiganjo // Architect of Restoration
+1 Compulsive Research
+1 Barkform Harvester
+1 Mox Tantalite
+1 Kastral, the Windcrested
+1 Light of Promise
+1 Ao, the Dawn Sky
+1 Annul
+1 Desert
+1 Tidal Barracuda
+1 Keiga, the Tide Star
+1 The Golden Throne
+1 Ossification
+1 Umbra Mystic
+1 Jackdaw Savior
+1 Phyrexian Rebirth
+1 Akroma, Angel of Wrath
+1 Research Thief
+1 Luck Bobblehead
+1 Helping Hand
+1 Stifle
+1 Ultima Weapon
+1 Desecrated Tomb
+1 Phial of Galadriel
+1 Kitesail Larcenist
+1 Destroy Evil
+1 Maelstrom Colossus
+1 Machinist's Arsenal
+1 Cerulean Wisps
+1 Senu, Keen-Eyed Protector
+1 Deeproot Pilgrimage
+1 Planar Bridge
+1 Thraben Watcher
+1 Unwanted Remake
+1 Cosmic Cube
+1 Distinguished Conjurer
+1 Lost Jitte
+1 Malevolent Hermit // Benevolent Geist
+1 Moonlit Meditation
+1 Aang, Airbending Master
+1 Thrumming Hivepool
+1 Peek
+1 The Deck of Many Things
+1 Mage-Ring Network
+1 Darien, King of Kjeldor
+1 Seafloor Oracle
+1 Omni-Changeling
+1 Auramancer
+1 Urza, Prince of Kroog
+1 Zephyr Boots
+1 Séance Board
+1 Thran Portal
+1 Remand
+1 Mindslaver
+1 Impassioned Orator
+1 Crush Contraband
+1 Archetype of Courage
+1 Nanogene Conversion
+1 Flash Photography
+1 Calamity of the Titans
+1 Flickering Hound
+1 Dream Fracture
+1 Aunt May
+1 Cryptic Caves
+1 Scampering Surveyor
+1 Ichorclaw Myr
+1 Deranged Assistant
+1 Yorion, Sky Nomad
+1 Pensive Professor
+1 Shrieking Drake
+1 Sokrates, Athenian Teacher
+1 Labyrinth of Skophos
+1 Nerd Rage
+1 Phyrexian Censor
+1 Mechtitan Core
+1 Vodalian Hexcatcher
+1 Kelpie Guide
+1 Wojek Investigator
+1 Divine Resilience
+1 Securitron Squadron
+1 Blatant Thievery
+1 Wizard's Retort
+1 Strixhaven Stadium
+1 Skittering Invasion
+1 Taigam, Master Opportunist
+1 Serpent of Yawning Depths
+1 Mind Flayer
+1 Seasoned Dungeoneer
+1 Naya Panorama
+1 Samut, Tyrant of Naktamun
+1 Serum Snare
+1 Personify
+1 Emeritus of Ideation // Ancestral Recall
+1 Guardian Scalelord
+1 Sunken Palace
+1 Mm'menon, the Right Hand
+1 Summon: Good King Mog XII
+1 Naga Fleshcrafter
+1 Viridian Longbow
+1 Arc Reactor
+1 Gilraen, Dúnedain Protector
+1 Malleable Impostor
+1 Polymorphist's Jest
+1 Ugin's Mastery
+1 Brainstone
+1 Kiora Bests the Sea God
+1 Angelic Skirmisher
+1 Deekah, Fractal Theorist
+1 Battle Mastery
+1 Keep Watch
+1 Cleaver Skaab
+1 Summon: Shiva
+1 Entrapment Maneuver
+1 Condemn
+1 Deliberate
+1 Of Herbs and Stewed Rabbit
+1 Dauntless Dismantler
+1 Glimmervoid
+1 Hammerhead Tyrant
+1 Eagle Vision
+1 Pyre of Heroes
+1 Everything Comes to Dust
+1 Eternal Skylord
+1 Endless Evil
+1 Saruman's Trickery
+1 Moxite Refinery
+1 Aphetto Alchemist
+1 Ishai, Ojutai Dragonspeaker
+1 Flood of Tears

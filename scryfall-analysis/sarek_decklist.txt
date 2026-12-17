@@ -1,0 +1,79 @@
+8 Plains
+8 Forest
+7 Island
+1 Curious Farm Animals
+1 Spider-Woman, Secret Agent
+1 Splinter & Leo, Father & Son
+1 Sakura-Tribe Scout
+1 Loki, God of Mischief
+1 Morska, Undersea Sleuth
+1 The Fifth Doctor
+1 Bounding Felidar
+1 Karvanista, Loyal Lupari // Lupari Shield
+1 Undercover Skrull
+1 Momo, Rambunctious Rascal
+1 Genghis Frog
+1 Hulk, Brutal Brawler
+1 Ruric Thar, Biomagus
+1 Relief Captain
+1 Mercenary Informer
+1 Dryad of the Ilysian Grove
+1 Enduring Innocence
+1 Badgermole Cub
+1 Ouroboroid
+1 The Gaffer
+1 Krang, Utrom Warlord
+1 Thornvault Forager
+1 Wakening Sun's Avatar
+1 White Plume Adventurer
+1 Bramble Familiar // Fetch Quest
+1 Composer of Spring
+1 Galadriel, Light of Valinor
+1 Ao, the Dawn Sky
+1 Summon: Good King Mog XII
+1 Finneas, Ace Archer
+1 Filigree Vector
+1 Cryptolith Fragment // Aurora of Emrakul
+1 Flopsie, Bumi's Buddy
+1 Docent of Perfection // Final Iteration
+1 Whiptongue Hydra
+1 Selfless Samurai
+1 Denzilore Fatehold
+1 Storm Fleet Negotiator
+1 Friendly Teddy
+1 Striding Shotcaller // Run the Play
+1 Lulu, Loyal Hollyphant
+1 Undermountain Adventurer
+1 Acquisition Octopus
+1 Shattered Acolyte
+1 Loch Mare
+1 Parcel Myr
+1 Jadzia Dax, Living Legacy
+1 Greenbelt Radical
+1 Waterfront Bouncer
+1 Weftblade Enhancer
+1 Lt. Arex, Ever-Adapting
+1 Wishmonger
+1 Living Library
+1 Sage-Eye Avengers
+1 Skywarp Skaab
+1 Saavik, Stoic Student
+1 Viscerid Drone
+1 Pelia, Immortal Innovator
+1 Mycoloth
+1 Wilderland Scrounger
+1 Abandoned Air Temple
+1 Gavony Township
+1 Ba Sing Se
+1 Restless Anchorage
+1 Sidequest: Catch a Fish // Cooking Campsite
+1 Bretagard Stronghold
+1 Starfleet Academy
+1 Command Tower
+1 Spara's Headquarters
+1 Hallowed Fountain
+1 Glacial Fortress
+1 Temple Garden
+1 Canopy Vista
+1 Breeding Pool
+1 Hinterland Harbor
